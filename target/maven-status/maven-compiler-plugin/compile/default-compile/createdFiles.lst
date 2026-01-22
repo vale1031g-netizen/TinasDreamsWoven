@@ -1,0 +1,4 @@
+com\mycompany\tinasdreamswoven\controller\ProductoController.class
+com\mycompany\tinasdreamswoven\model\Producto.class
+com\mycompany\tinasdreamswoven\service\ProductoService.class
+com\mycompany\tinasdreamswoven\TinasDreamsWoven.class
